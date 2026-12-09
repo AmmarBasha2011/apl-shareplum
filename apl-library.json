@@ -1,20 +1,20 @@
 {
-  "name": "shareplum",
-  "package": "SharePlum",
-  "version": "1.0.0",
-  "title": "مكتبة shareplum — مكتبة shareplum للغة APL للغة APL",
-  "description": "مكتبة shareplum للغة APL. كلمات عربية للغة APL تلف حزمة shareplum.",
-  "entry": "shareplum_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "SharePlum"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "shareplum"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-shareplum"
+ "name": "shareplum",
+ "package": "SharePlum",
+ "version": "1.0.0",
+ "title": "مكتبة shareplum للغة APL",
+ "description": "مكتبة shareplum للغة APL. كلمات عربية للغة APL تلف حزمة shareplum.",
+ "entry": "shareplum_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "SharePlum"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "shareplum"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-shareplum"
 }
